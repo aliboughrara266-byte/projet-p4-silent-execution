@@ -1,0 +1,11 @@
+﻿id,timestamp,action,target_id,result,state_before,state_after,state_changed,details
+1,2026-12-23 17:26:18.190,SCENARIO_CHARGE,SYSTEM,SUCCES,,,False,"Scénario 'Cas obligatoire — Double blocage de F01 puis restauration' chargé : 1 fichier(s) fictif(s), profil 'Profil_Validation_F01'."
+2,2026-12-23 17:26:18.190,SIMULATION_DEMARREE,SYSTEM,SUCCES,,,False,Simulation 'Cas obligatoire — Double blocage de F01 puis restauration' déclenchée depuis : calculatrice.
+3,2026-12-23 17:26:18.190,LECTURE_PROFIL,Profil_Validation_F01,SUCCES,,,False,"Lecture simulée terminée : 12 entrée(s) traitée(s), 0 catégorie(s) absente(s)."
+4,2026-12-23 17:26:18.190,CATEGORIE_LUE,identifiants,SUCCES,,,False,Catégorie 'identifiants' lue : 3 entrée(s) fictive(s) traitée(s).
+5,2026-12-23 17:26:18.190,CATEGORIE_LUE,cookies,SUCCES,,,False,Catégorie 'cookies' lue : 4 entrée(s) fictive(s) traitée(s).
+6,2026-12-23 17:26:18.190,CATEGORIE_LUE,historique,SUCCES,,,False,Catégorie 'historique' lue : 5 entrée(s) fictive(s) traitée(s).
+7,2026-12-23 17:26:18.190,FICHIER_BLOQUE,F01,SUCCES,disponible,bloqué,True,F01 est passé de 'disponible' à 'bloqué'.
+8,2026-12-23 17:26:18.190,BLOCAGE_IGNORE,F01,IGNOREE_DEJA_BLOQUE,bloqué,bloqué,False,F01 est déjà bloqué : aucun changement d'état.
+9,2026-12-23 17:26:18.190,FICHIER_RESTAURE,F01,SUCCES,bloqué,disponible,True,F01 restauré de 'bloqué' vers 'disponible'.
+10,2026-12-23 17:26:18.190,RESTAURATION_COMPLETE,SYSTEM,SUCCES,,,False,Restauration terminée : 1 fichier(s) ramené(s) à leur état initial.

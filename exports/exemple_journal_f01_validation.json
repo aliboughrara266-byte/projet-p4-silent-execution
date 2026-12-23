@@ -1,0 +1,118 @@
+{
+  "project": "P4 - Silent Execution (Simulation fictive)",
+  "exported_at": "2026-12-23 17:26:18",
+  "total_events": 10,
+  "total_state_changes": 2,
+  "events": [
+    {
+      "id": 1,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "SCENARIO_CHARGE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Scénario 'Cas obligatoire — Double blocage de F01 puis restauration' chargé : 1 fichier(s) fictif(s), profil 'Profil_Validation_F01'."
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "SIMULATION_DEMARREE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Simulation 'Cas obligatoire — Double blocage de F01 puis restauration' déclenchée depuis : calculatrice."
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "LECTURE_PROFIL",
+      "target_id": "Profil_Validation_F01",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Lecture simulée terminée : 12 entrée(s) traitée(s), 0 catégorie(s) absente(s)."
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "CATEGORIE_LUE",
+      "target_id": "identifiants",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'identifiants' lue : 3 entrée(s) fictive(s) traitée(s)."
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "CATEGORIE_LUE",
+      "target_id": "cookies",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'cookies' lue : 4 entrée(s) fictive(s) traitée(s)."
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "CATEGORIE_LUE",
+      "target_id": "historique",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'historique' lue : 5 entrée(s) fictive(s) traitée(s)."
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "FICHIER_BLOQUE",
+      "target_id": "F01",
+      "result": "SUCCES",
+      "state_before": "disponible",
+      "state_after": "bloqué",
+      "state_changed": true,
+      "details": "F01 est passé de 'disponible' à 'bloqué'."
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "BLOCAGE_IGNORE",
+      "target_id": "F01",
+      "result": "IGNOREE_DEJA_BLOQUE",
+      "state_before": "bloqué",
+      "state_after": "bloqué",
+      "state_changed": false,
+      "details": "F01 est déjà bloqué : aucun changement d'état."
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "FICHIER_RESTAURE",
+      "target_id": "F01",
+      "result": "SUCCES",
+      "state_before": "bloqué",
+      "state_after": "disponible",
+      "state_changed": true,
+      "details": "F01 restauré de 'bloqué' vers 'disponible'."
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-12-23 17:26:18.190",
+      "action": "RESTAURATION_COMPLETE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Restauration terminée : 1 fichier(s) ramené(s) à leur état initial."
+    }
+  ]
+}

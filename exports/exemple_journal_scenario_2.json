@@ -1,0 +1,162 @@
+{
+  "project": "P4 - Silent Execution (Simulation fictive)",
+  "exported_at": "2026-12-23 17:26:18",
+  "total_events": 14,
+  "total_state_changes": 4,
+  "events": [
+    {
+      "id": 1,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "SCENARIO_CHARGE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Scénario 'Scénario 2 — Catégorie absente & tentatives multiples' chargé : 3 fichier(s) fictif(s), profil 'Profil_Scenario_2'."
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "SIMULATION_DEMARREE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Simulation 'Scénario 2 — Catégorie absente & tentatives multiples' déclenchée depuis : calculatrice."
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "LECTURE_PROFIL",
+      "target_id": "Profil_Scenario_2",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Lecture simulée terminée : 8 entrée(s) traitée(s), 1 catégorie(s) absente(s)."
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "CATEGORIE_LUE",
+      "target_id": "identifiants",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'identifiants' lue : 3 entrée(s) fictive(s) traitée(s)."
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "CATEGORIE_ABSENTE",
+      "target_id": "cookies",
+      "result": "ABSENTE",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'cookies' absente du profil fictif (0 entrée traitée)."
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "CATEGORIE_LUE",
+      "target_id": "historique",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Catégorie 'historique' lue : 5 entrée(s) fictive(s) traitée(s)."
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "FICHIER_BLOQUE",
+      "target_id": "F01",
+      "result": "SUCCES",
+      "state_before": "disponible",
+      "state_after": "bloqué",
+      "state_changed": true,
+      "details": "F01 est passé de 'disponible' à 'bloqué'."
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "FICHIER_BLOQUE",
+      "target_id": "F02",
+      "result": "SUCCES",
+      "state_before": "disponible",
+      "state_after": "bloqué",
+      "state_changed": true,
+      "details": "F02 est passé de 'disponible' à 'bloqué'."
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "BLOCAGE_IGNORE",
+      "target_id": "F01",
+      "result": "IGNOREE_DEJA_BLOQUE",
+      "state_before": "bloqué",
+      "state_after": "bloqué",
+      "state_changed": false,
+      "details": "F01 est déjà bloqué : aucun changement d'état."
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "BLOCAGE_INTROUVABLE",
+      "target_id": "F99",
+      "result": "INTROUVABLE",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Fichier fictif introuvable : F99"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "BLOCAGE_IGNORE",
+      "target_id": "F02",
+      "result": "IGNOREE_DEJA_BLOQUE",
+      "state_before": "bloqué",
+      "state_after": "bloqué",
+      "state_changed": false,
+      "details": "F02 est déjà bloqué : aucun changement d'état."
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "FICHIER_RESTAURE",
+      "target_id": "F01",
+      "result": "SUCCES",
+      "state_before": "bloqué",
+      "state_after": "disponible",
+      "state_changed": true,
+      "details": "F01 restauré de 'bloqué' vers 'disponible'."
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "FICHIER_RESTAURE",
+      "target_id": "F02",
+      "result": "SUCCES",
+      "state_before": "bloqué",
+      "state_after": "disponible",
+      "state_changed": true,
+      "details": "F02 restauré de 'bloqué' vers 'disponible'."
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-12-23 17:26:18.185",
+      "action": "RESTAURATION_COMPLETE",
+      "target_id": "SYSTEM",
+      "result": "SUCCES",
+      "state_before": null,
+      "state_after": null,
+      "state_changed": false,
+      "details": "Restauration terminée : 2 fichier(s) ramené(s) à leur état initial."
+    }
+  ]
+}
